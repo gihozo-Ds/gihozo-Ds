@@ -12,7 +12,7 @@
 ---
 
 ## 🚀 About Me  
-- 📊 I’m a 3rd-year Statistics student passionate about **data science and AI**.    
+- 📊 I’m a 4th-year Statistics student passionate about **data science and AI**.    
 - 🌍 Interested in how data can solve **real world problems**.  
 
 ---
